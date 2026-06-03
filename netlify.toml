@@ -1,0 +1,3 @@
+[build]
+  command = "npm install && npx tailwindcss -i ./src/input.css -o ./dist/tailwind.css --minify"
+  publish = "."
