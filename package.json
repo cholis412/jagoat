@@ -1,0 +1,12 @@
+{
+  "name": "pt-jago-sehat-alami-crm",
+  "version": "1.0.0",
+  "description": "PT. Jago Sehat Alami - CRM System",
+  "main": "index.html",
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o css/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}
